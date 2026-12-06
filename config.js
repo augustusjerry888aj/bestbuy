@@ -4,7 +4,7 @@ window.SITE_CONFIG = {
   siteName: "BuySure",
 
   // Sliding banner at the top of the home page. Add, remove or edit slides.
-  // icon can be: box, electronics, phone, laptop, kitchen, home, fitness, fashion, beauty, watch
+  // icon can be: box, mic, electronics, phone, laptop, kitchen, home, fitness, fashion, beauty, watch
   heroSlides: [
     {
       eyebrow: "Handpicked · Reviewed · Bought on Amazon",
@@ -30,7 +30,7 @@ window.SITE_CONFIG = {
   ],
 
   // Your Amazon Associates tracking ID (from affiliate-program.amazon.in). Usually ends in -21.
-  amazonTag: "yourtag-21",
+  amazonTag: "augustus0d0-21",
 
   // Your Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX). Leave as is to turn tracking off.
   ga4Id: "G-XXXXXXXXXX",

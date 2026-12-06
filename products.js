@@ -11,7 +11,7 @@
 //         1) Upload a photo into the "images" folder on GitHub, then write "images/your-photo.jpg"
 //         2) Paste a picture web address, e.g. "https://.../photo.jpg"
 //         Leave it "" and a clean icon is shown (picked from the category).
-// icon  = OPTIONAL icon when there is no photo: box, electronics, phone, laptop, kitchen,
+// icon  = OPTIONAL icon when there is no photo: box, mic, electronics, phone, laptop, kitchen,
 //         home, fitness, fashion, beauty, watch
 //         Amazon rule: don't download Amazon's own product photos and re-upload them.
 //         Use your own photos, the maker's official photos, or image links Amazon gives you.
@@ -19,6 +19,15 @@
 // because they go out of date. The button says "Check price on Amazon" instead.
 
 window.PRODUCTS = [
+  {
+    asin: "B0G43DF5QZ",
+    name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
+    category: "Audio",
+    description: "XLR condenser mic built for podcasting, streaming, voice-overs and home recording.",
+    image: "",
+    icon: "mic",
+    badge: "New"
+  },
   {
     link: "https://link.amazon/B0hV2J8EK",
     name: "Product #1",          // TODO: type the product name

@@ -40,9 +40,10 @@
     fashion: '<path d="M8 3l-5 3 2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 01-8 0z"/>',
     beauty: '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
     watch: '<circle cx="12" cy="12" r="6"/><path d="M9 6l1-4h4l1 4M9 18l1 4h4l1-4M12 10v2l1.5 1"/>',
+    mic: '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4M8 22h8"/>',
     laptop: '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'
   };
-  var KEYWORDS = [["electronics", /electron|audio|headphone|speaker|earbud|gadget/i], ["phone", /phone|mobile/i], ["laptop", /laptop|computer|pc|tech/i],
+  var KEYWORDS = [["mic", /mic|microphone|podcast/i], ["electronics", /electron|audio|headphone|speaker|earbud|gadget/i], ["phone", /phone|mobile/i], ["laptop", /laptop|computer|pc|tech/i],
     ["kitchen", /kitchen|cook|appliance/i], ["home", /home|decor|furniture/i], ["fitness", /fitness|sport|gym|health/i],
     ["fashion", /fashion|cloth|apparel|shoe/i], ["beauty", /beauty|care|grooming|skin/i], ["watch", /watch|accessor/i]];
   var TINTS = ["#e8efff", "#e6f6f1", "#f1ecff", "#fff2e5", "#e8f4fb", "#f3f4f6"];
