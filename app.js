@@ -44,9 +44,10 @@
     keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
     ac: '<rect x="2" y="4" width="20" height="9" rx="2"/><path d="M6 10h12M8 17v3M12 16v5M16 17v3"/>',
     music: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+    gaming: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M4.5 15.5l5.3-2.3M19.5 15.5l-5.3-2.3"/>',
     laptop: '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'
   };
-  var KEYWORDS = [["music", /music|guitar|instrument/i], ["ac", /\bac\b|air condition|cooling/i], ["keyboard", /keyboard|mouse/i], ["mic", /mic|microphone|podcast/i], ["electronics", /electron|audio|headphone|speaker|earbud|gadget/i], ["phone", /phone|mobile/i], ["laptop", /laptop|computer|pc|tech/i],
+  var KEYWORDS = [["gaming", /gaming|racing|wheel|controller|console/i], ["music", /music|guitar|instrument/i], ["ac", /\bac\b|air condition|cooling/i], ["keyboard", /keyboard|mouse/i], ["mic", /mic|microphone|podcast/i], ["electronics", /electron|audio|headphone|speaker|earbud|gadget/i], ["phone", /phone|mobile/i], ["laptop", /laptop|computer|pc|tech/i],
     ["kitchen", /kitchen|cook|appliance/i], ["home", /home|decor|furniture/i], ["fitness", /fitness|sport|gym|health/i],
     ["fashion", /fashion|cloth|apparel|shoe/i], ["beauty", /beauty|care|grooming|skin/i], ["watch", /watch|accessor/i]];
   var TINTS = ["#e8efff", "#e6f6f1", "#f1ecff", "#fff2e5", "#e8f4fb", "#f3f4f6"];

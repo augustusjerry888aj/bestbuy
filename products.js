@@ -11,7 +11,7 @@
 //         1) Upload a photo into the "images" folder on GitHub, then write "images/your-photo.jpg"
 //         2) Paste a picture web address, e.g. "https://.../photo.jpg"
 //         Leave it "" and a clean icon is shown (picked from the category).
-// icon  = OPTIONAL icon when there is no photo: box, mic, keyboard, ac, music, electronics, phone, laptop, kitchen,
+// icon  = OPTIONAL icon when there is no photo: box, mic, keyboard, ac, music, gaming, electronics, phone, laptop, kitchen,
 //         home, fitness, fashion, beauty, watch
 //         Amazon rule: don't download Amazon's own product photos and re-upload them.
 //         Use your own photos, the maker's official photos, or image links Amazon gives you.
@@ -61,6 +61,15 @@ window.PRODUCTS = [
     category: "Musical Instruments",
     description: "Height-adjustable sheet music stand (K-NSTD-NK09F) for practice, lessons and live performance.",
     icon: "music",
+    image: "",
+    badge: ""
+  },
+  {
+    asin: "B013DYX7BS",
+    name: "Logitech G29 Driving Force Racing Wheel",
+    category: "Gaming",
+    description: "Force-feedback racing wheel with pedals for a realistic driving feel in racing games.",
+    icon: "gaming",
     image: "",
     badge: ""
   },
