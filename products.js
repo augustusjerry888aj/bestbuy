@@ -86,7 +86,7 @@ window.PRODUCTS = [
     asin: "B0BS1QCFHX",
     name: "Sony Wireless Noise Cancelling Headphones with Multi-Point Connection",
     category: "Audio",
-    description: "Lightweight Sony wireless headphones with noise cancelling and multi-point pairing, so you can switch between phone and laptop easily.",
+    description: "Sony wireless headphones with noise cancelling and multi-point pairing, so you can switch between phone and laptop easily.",
     icon: "electronics",
     image: "",
     badge: ""
