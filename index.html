@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jeeva Gifts | Handpicked gift ideas for every occasion</title>
+  <meta name="description" content="Handpicked gift ideas for birthdays, festivals, anniversaries and more. Browse and buy on Amazon." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="analytics.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="/" class="logo">🎁 Jeeva<span>Gifts</span></a>
+      <nav><a href="#products">Gifts</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Find the perfect gift, faster.</h1>
+      <p>Handpicked gift ideas for birthdays, festivals and every special moment. Browse here, buy safely on Amazon.</p>
+      <a href="#products" class="btn btn-light">Browse gifts</a>
+    </div>
+  </section>
+
+  <main id="products" class="wrap">
+    <p class="disclosure-top">As an Amazon Associate, Jeeva Gifts earns from qualifying purchases.</p>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search gifts..." aria-label="Search gifts" />
+      <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+    </div>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>No gifts match your search.</p>
+  </main>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About Jeeva Gifts</h2>
+      <p>We look through thousands of products to pick thoughtful, well-reviewed gifts so you don't have to. When you click a product, you're taken to Amazon to see the latest price and buy securely.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Affiliate disclosure:</strong> Jeeva Gifts is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.in. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on Amazon and may change.</p>
+      <p><a href="privacy.html">Privacy policy</a> · © <span id="year"></span> Jeeva Gifts</p>
+    </div>
+  </footer>
+
+  <dialog id="modal" class="modal">
+    <button class="modal-close" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
