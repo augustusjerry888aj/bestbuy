@@ -11,7 +11,7 @@
 //         1) Upload a photo into the "images" folder on GitHub, then write "images/your-photo.jpg"
 //         2) Paste a picture web address, e.g. "https://.../photo.jpg"
 //         Leave it "" and a clean icon is shown (picked from the category).
-// icon  = OPTIONAL icon when there is no photo: box, mic, keyboard, electronics, phone, laptop, kitchen,
+// icon  = OPTIONAL icon when there is no photo: box, mic, keyboard, ac, electronics, phone, laptop, kitchen,
 //         home, fitness, fashion, beauty, watch
 //         Amazon rule: don't download Amazon's own product photos and re-upload them.
 //         Use your own photos, the maker's official photos, or image links Amazon gives you.
@@ -43,6 +43,15 @@ window.PRODUCTS = [
     category: "Computer Accessories",
     description: "Compact tenkeyless mechanical keyboard that saves desk space, a budget-friendly pick for gaming setups.",
     icon: "keyboard",
+    image: "",
+    badge: ""
+  },
+  {
+    asin: "B0G9V5F1RW",
+    name: "Samsung WindFree 1.5 Ton 3 Star Inverter Split AC",
+    category: "Home Appliances",
+    description: "Samsung WindFree inverter split AC (model AR60H18D1LWNNA), designed to cool without harsh direct drafts.",
+    icon: "ac",
     image: "",
     badge: ""
   },
