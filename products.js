@@ -60,7 +60,7 @@ window.PRODUCTS = [
     name: "Kreo Mechanical Keyboard with Backlight & Detachable Cable",
     category: "Gaming & PC",
     description: "Anti-ghosting mechanical keyboard with backlighting and a detachable cable, for gaming and fast typing.",
-    image: "",
+    image: "images/kreo-keyboard.jpg",
     icon: "keyboard",
     badge: ""
   },
@@ -114,7 +114,7 @@ window.PRODUCTS = [
     name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
     category: "Music & Creators",
     description: "XLR condenser mic built for podcasting, streaming, voice-overs and home recording.",
-    image: "",
+    image: "images/maono-a04-mic.jpg",
     icon: "mic",
     badge: ""
   },
