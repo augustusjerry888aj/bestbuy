@@ -74,6 +74,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    asin: "B09XS7JWHH",
+    name: "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+    category: "Audio",
+    description: "Premium wireless over-ear headphones with industry-leading noise cancelling for travel, work and music.",
+    icon: "electronics",
+    image: "",
+    badge: ""
+  },
+  {
     link: "https://link.amazon/B0hV2J8EK",
     name: "Product #1",          // TODO: type the product name
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
