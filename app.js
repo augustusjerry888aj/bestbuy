@@ -29,19 +29,42 @@
     return url.toString();
   }
 
-  function picture(p, cls) {
-    if (p.image) return '<img class="' + cls + '" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" />';
-    return '<div class="' + cls + ' placeholder" aria-hidden="true">' + esc(p.emoji || "🎁") + "</div>";
+  // Clean line icons used when a product has no photo. Picked from the product's "icon" or category.
+  var ICONS = {
+    box: '<path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/>',
+    electronics: '<path d="M3 14v-2a9 9 0 0118 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',
+    phone: '<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',
+    kitchen: '<path d="M4 10h14v5a6 6 0 01-6 6h-2a6 6 0 01-6-6v-5z"/><path d="M18 12h1.5a2.5 2.5 0 010 5H18"/><path d="M8 3v3M12 3v3"/>',
+    home: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+    fitness: '<path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/>',
+    fashion: '<path d="M8 3l-5 3 2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 01-8 0z"/>',
+    beauty: '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
+    watch: '<circle cx="12" cy="12" r="6"/><path d="M9 6l1-4h4l1 4M9 18l1 4h4l1-4M12 10v2l1.5 1"/>',
+    laptop: '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'
+  };
+  var KEYWORDS = [["electronics", /electron|audio|headphone|speaker|earbud|gadget/i], ["phone", /phone|mobile/i], ["laptop", /laptop|computer|pc|tech/i],
+    ["kitchen", /kitchen|cook|appliance/i], ["home", /home|decor|furniture/i], ["fitness", /fitness|sport|gym|health/i],
+    ["fashion", /fashion|cloth|apparel|shoe/i], ["beauty", /beauty|care|grooming|skin/i], ["watch", /watch|accessor/i]];
+  var TINTS = ["#e8efff", "#e6f6f1", "#f1ecff", "#fff2e5", "#e8f4fb", "#f3f4f6"];
+  function iconFor(p) {
+    if (p.icon && ICONS[p.icon]) return ICONS[p.icon];
+    for (var k = 0; k < KEYWORDS.length; k++) if (KEYWORDS[k][1].test((p.category || "") + " " + (p.name || ""))) return ICONS[KEYWORDS[k][0]];
+    return ICONS.box;
+  }
+  function picture(p, cls, i) {
+    if (p.image) return '<div class="' + cls + ' has-photo"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" /></div>';
+    return '<div class="' + cls + ' placeholder" style="--tint:' + TINTS[(i || 0) % TINTS.length] + '" aria-hidden="true">' +
+      '<svg viewBox="0 0 24 24">' + iconFor(p) + "</svg></div>";
   }
 
   function buyButton(p, i, where) {
-    return '<a class="btn btn-buy" href="' + esc(amazonUrl(p)) + '" target="_blank" rel="sponsored nofollow noopener" data-i="' + i + '" data-where="' + where + '">Check price on Amazon</a>';
+    return '<a class="btn btn-buy" href="' + esc(amazonUrl(p)) + '" target="_blank" rel="sponsored nofollow noopener" data-i="' + i + '" data-where="' + where + '">Check price on Amazon <span class="arrow">&rarr;</span></a>';
   }
 
   function card(p, i) {
     return '<article class="card">' +
       '<button class="card-look" data-look="' + i + '" aria-label="View details for ' + esc(p.name) + '">' +
-        picture(p, "card-img") +
+        picture(p, "card-img", i) +
         (p.badge ? '<span class="badge">' + esc(p.badge) + "</span>" : "") +
       "</button>" +
       '<div class="card-body">' +
@@ -86,7 +109,7 @@
     var look = e.target.closest("[data-look]");
     if (look) {
       var i = +look.getAttribute("data-look"), p = products[i];
-      modalBody.innerHTML = '<div class="modal-grid">' + picture(p, "modal-img") +
+      modalBody.innerHTML = '<div class="modal-grid">' + picture(p, "modal-img", i) +
         '<div><p class="cat">' + esc(p.category) + "</p><h2>" + esc(p.name) + "</h2><p>" + esc(p.description) + "</p>" +
         buyButton(p, i, "details") +
         '<p class="small">You\'ll be taken to Amazon.in to see the latest price and buy. As an Amazon Associate we earn from qualifying purchases.</p></div></div>';
@@ -108,4 +131,66 @@
   modal.addEventListener("click", function (e) { if (e.target === modal) modal.close(); });
 
   render();
+
+  // ===== Hero slider =====
+  (function () {
+    var slides = (cfg.heroSlides && cfg.heroSlides.length) ? cfg.heroSlides : [{ title: "Top products, handpicked for you.", text: "", button: "Browse products", icon: "box" }];
+    var track = document.getElementById("hero-track"), dots = document.getElementById("hero-dots"), bar = document.getElementById("hero-bar");
+    var accents = ["#3b82f6", "#22c55e", "#a855f7", "#f59e0b"];
+    track.innerHTML = slides.map(function (s, k) {
+      var ic = ICONS[s.icon] || ICONS.box;
+      return '<div class="slide' + (k === 0 ? " active" : "") + '" style="--accent:' + accents[k % accents.length] + '" aria-hidden="' + (k !== 0) + '">' +
+        '<div class="wrap slide-inner">' +
+          '<div class="slide-copy">' +
+            (s.eyebrow ? '<p class="eyebrow">' + esc(s.eyebrow) + "</p>" : "") +
+            "<h1>" + esc(s.title) + "</h1>" +
+            (s.text ? '<p class="hero-sub">' + esc(s.text) + "</p>" : "") +
+            '<div class="hero-actions"><a href="#products" class="btn btn-primary">' + esc(s.button || "Browse products") + ' <span class="arrow">&rarr;</span></a>' +
+            '<a href="#why" class="btn btn-ghost">How it works</a></div>' +
+          "</div>" +
+          '<div class="slide-art" aria-hidden="true">' +
+            '<div class="orb"></div>' +
+            '<div class="art-card main"><svg viewBox="0 0 24 24">' + ic + "</svg></div>" +
+            '<div class="art-card chip1"><span class="dot"></span>Top rated</div>' +
+            '<div class="art-card chip2"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Secure on Amazon</div>' +
+          "</div>" +
+        "</div></div>";
+    }).join("");
+    dots.innerHTML = slides.map(function (_, k) { return '<button aria-label="Go to slide ' + (k + 1) + '"' + (k === 0 ? ' class="on"' : "") + "></button>"; }).join("");
+    var cur = 0, timer, DELAY = 6000;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function go(n) {
+      cur = (n + slides.length) % slides.length;
+      track.style.transform = "translateX(" + (-100 * cur) + "%)";
+      track.querySelectorAll(".slide").forEach(function (el, k) { el.classList.toggle("active", k === cur); el.setAttribute("aria-hidden", k !== cur); });
+      dots.querySelectorAll("button").forEach(function (d, k) { d.classList.toggle("on", k === cur); });
+      restart();
+    }
+    function restart() {
+      clearTimeout(timer);
+      if (slides.length < 2 || reduce) return;
+      bar.style.transition = "none"; bar.style.width = "0";
+      void bar.offsetWidth;
+      bar.style.transition = "width " + DELAY + "ms linear"; bar.style.width = "100%";
+      timer = setTimeout(function () { go(cur + 1); }, DELAY);
+    }
+    document.getElementById("hero-prev").onclick = function () { go(cur - 1); };
+    document.getElementById("hero-next").onclick = function () { go(cur + 1); };
+    dots.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) go([].indexOf.call(dots.children, b)); });
+    var hero = track.parentNode, sx = null;
+    hero.addEventListener("mouseenter", function () { clearTimeout(timer); bar.style.transition = "none"; });
+    hero.addEventListener("mouseleave", restart);
+    hero.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    hero.addEventListener("touchend", function (e) { if (sx == null) return; var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1)); sx = null; });
+    if (slides.length < 2) { document.getElementById("hero-prev").hidden = document.getElementById("hero-next").hidden = true; dots.hidden = true; }
+    restart();
+  })();
+
+  // Gentle fade-in as sections scroll into view.
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+  } else document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
 })();

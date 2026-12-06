@@ -10,7 +10,9 @@
 // image = OPTIONAL product photo. Two ways:
 //         1) Upload a photo into the "images" folder on GitHub, then write "images/your-photo.jpg"
 //         2) Paste a picture web address, e.g. "https://.../photo.jpg"
-//         Leave it "" and the emoji placeholder is shown.
+//         Leave it "" and a clean icon is shown (picked from the category).
+// icon  = OPTIONAL icon when there is no photo: box, electronics, phone, laptop, kitchen,
+//         home, fitness, fashion, beauty, watch
 //         Amazon rule: don't download Amazon's own product photos and re-upload them.
 //         Use your own photos, the maker's official photos, or image links Amazon gives you.
 // Don't type prices here: Amazon's rules don't allow showing prices you typed by hand,
@@ -23,7 +25,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -32,7 +33,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -41,7 +41,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -50,7 +49,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -59,7 +57,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -68,7 +65,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -77,7 +73,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -86,7 +81,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -95,7 +89,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -104,7 +97,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -113,7 +105,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   },
   {
@@ -122,7 +113,6 @@ window.PRODUCTS = [
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
     description: "A handpicked product. Tap to see details, reviews and the latest price on Amazon.",
     image: "",
-    emoji: "🛍️",
     badge: ""
   }
 ];

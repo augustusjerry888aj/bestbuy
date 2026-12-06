@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>BuySure | Handpicked products, best prices on Amazon</title>
   <meta name="description" content="Handpicked, well-reviewed products in one place. Browse and buy on Amazon." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='28' fill='%232563eb'/><path d='M28 52l14 14 30-30' fill='none' stroke='white' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script src="config.js"></script>
   <script src="products.js"></script>
@@ -14,40 +17,62 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a href="/" class="logo"><span data-logo-emoji>🛍️</span> <span data-site-name>BuySure</span></a>
-      <nav><a href="#products">Products</a><a href="#about">About</a></nav>
+      <a href="/" class="logo">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M9 16.5l4.5 4.5L23 11.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-site-name>BuySure</span>
+      </a>
+      <nav><a href="#products">Products</a><a href="#why">Why us</a><a href="#about">About</a></nav>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="wrap">
-      <h1 data-headline>Top products, handpicked for you.</h1>
-      <p data-tagline>Compare our favourite products in one place, then buy safely on Amazon at the latest price.</p>
-      <a href="#products" class="btn btn-light">Browse products</a>
+  <section class="hero" aria-roledescription="carousel" aria-label="Highlights">
+    <div class="hero-track" id="hero-track">
+      <!-- Slides are built from heroSlides in config.js -->
+    </div>
+    <button class="hero-nav prev" id="hero-prev" aria-label="Previous slide">&#8249;</button>
+    <button class="hero-nav next" id="hero-next" aria-label="Next slide">&#8250;</button>
+    <div class="hero-dots" id="hero-dots"></div>
+    <div class="hero-progress"><span id="hero-bar"></span></div>
+  </section>
+
+  <section id="why" class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item reveal"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><h3>Secure checkout</h3><p>You buy directly on Amazon, with Amazon's payment and returns.</p></div></div>
+      <div class="trust-item reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Always the latest price</h3><p>Prices and deals are shown live on Amazon, never out of date.</p></div></div>
+      <div class="trust-item reveal"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><div><h3>Hand-checked picks</h3><p>Only well-reviewed products we'd recommend to friends.</p></div></div>
     </div>
   </section>
 
-  <main id="products" class="wrap">
-    <p class="disclosure-top">As an Amazon Associate, <span data-site-name>BuySure</span> earns from qualifying purchases.</p>
-    <div class="toolbar">
+  <main id="products" class="wrap section">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow dark">Our picks</p>
+        <h2>Featured products</h2>
+      </div>
       <input id="search" type="search" placeholder="Search products..." aria-label="Search products" />
-      <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
     </div>
+    <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
     <div id="grid" class="grid"></div>
     <p id="empty" class="empty" hidden>No products match your search.</p>
+    <p class="disclosure-top">As an Amazon Associate, <span data-site-name>BuySure</span> earns from qualifying purchases.</p>
   </main>
 
   <section id="about" class="about">
-    <div class="wrap">
+    <div class="wrap about-inner reveal">
       <h2>About <span data-site-name>BuySure</span></h2>
       <p>We look through thousands of products to pick useful, well-reviewed ones so you don't have to. When you click a product, you're taken to Amazon to see the latest price and buy securely.</p>
+      <a href="#products" class="btn btn-primary">Start browsing <span class="arrow">&rarr;</span></a>
     </div>
   </section>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p><strong>Affiliate disclosure:</strong> <span data-site-name>BuySure</span> is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.in. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on Amazon and may change.</p>
-      <p><a href="privacy.html">Privacy policy</a> · © <span id="year"></span> <span data-site-name>BuySure</span></p>
+      <div class="footer-top">
+        <a href="/" class="logo logo-light"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M9 16.5l4.5 4.5L23 11.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-site-name>BuySure</span></a>
+        <nav><a href="#products">Products</a><a href="privacy.html">Privacy policy</a></nav>
+      </div>
+      <p class="fine"><strong>Affiliate disclosure:</strong> <span data-site-name>BuySure</span> is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.in. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on Amazon and may change.</p>
+      <p class="fine">&copy; <span id="year"></span> <span data-site-name>BuySure</span>. All rights reserved.</p>
     </div>
   </footer>
 

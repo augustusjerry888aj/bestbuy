@@ -1,4 +1,4 @@
-# Jeeva Gifts: how to put your site live
+# BuySure: how to put your site live
 
 This guide takes about 1 hour the first time. Everything here is **free** except your domain renewal.
 
@@ -54,7 +54,7 @@ This guide takes about 1 hour the first time. Everything here is **free** except
 Do this **after** your site is live, because Amazon asks for your website address.
 
 1. Go to **https://affiliate-program.amazon.in** and sign up with your Amazon account.
-2. Enter `https://jeevagifts.in` as your website. Describe it as a gift recommendation site.
+2. Enter `https://jeevagifts.in` as your website. Describe it as a product recommendation site.
 3. When finished you get a **Tracking ID / Store ID** that looks like `jeevagifts-21`.
 4. In GitHub, open **config.js**, click the **pencil ✏️ icon**, and replace `yourtag-21` with your ID. Click **Commit changes**. The site updates in about a minute.
 
@@ -62,14 +62,14 @@ Good to know about Amazon's rules:
 - Amazon usually reviews new accounts after your **first 3 sales**, and may close accounts with no qualifying sales in the first 180 days. Share the site with friends and on social media early.
 - The disclosure **"As an Amazon Associate I earn from qualifying purchases"** must stay on the site. It's already on every page and in the footer. Don't remove it.
 - **Don't type prices by hand.** Amazon doesn't allow manually entered prices. The buttons say "Check price on Amazon" for this reason.
-- **Product photos:** don't download and re-upload Amazon's photos. Use your own photos, or image links that Amazon gives you through its tools (SiteStripe at the top of Amazon pages when signed in, or the Product Advertising API once you qualify). Until then, the cute emoji placeholders are fine.
+- **Product photos:** don't download and re-upload Amazon's photos. Use your own photos, or image links that Amazon gives you through its tools (SiteStripe at the top of Amazon pages when signed in, or the Product Advertising API once you qualify). Until then, the clean icon placeholders are fine.
 - Don't use your own links to buy things for yourself, and don't put the links in emails or e-books.
 
 ## Step 5: Turn on click tracking with Google Analytics (15 min)
 
 1. Go to **https://analytics.google.com** and sign in with a Google account. Click **Start measuring**.
-2. Account name: `Jeeva Gifts`. Property name: `jeevagifts.in`. Time zone: India. Currency: INR.
-3. Choose **Web**, enter `https://jeevagifts.in`, stream name `Jeeva Gifts`, and click **Create stream**.
+2. Account name: `BuySure`. Property name: `jeevagifts.in`. Time zone: India. Currency: INR.
+3. Choose **Web**, enter `https://jeevagifts.in`, stream name `BuySure`, and click **Create stream**.
 4. Copy the **Measurement ID** (looks like `G-AB12CD34EF`).
 5. In GitHub open **config.js**, click ✏️, replace `G-XXXXXXXXXX` with your ID, and **Commit changes**.
 

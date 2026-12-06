@@ -3,12 +3,31 @@ window.SITE_CONFIG = {
   // Your site's name, shown in the top bar, browser tab, footer and disclosure.
   siteName: "BuySure",
 
-  // Small picture shown before the name (any emoji).
-  logoEmoji: "🛍️",
-
-  // Big headline and the line under it on the home page.
-  headline: "Top products, handpicked for you.",
-  tagline: "Compare our favourite products in one place, then buy safely on Amazon at the latest price.",
+  // Sliding banner at the top of the home page. Add, remove or edit slides.
+  // icon can be: box, electronics, phone, laptop, kitchen, home, fitness, fashion, beauty, watch
+  heroSlides: [
+    {
+      eyebrow: "Handpicked · Reviewed · Bought on Amazon",
+      title: "Top products, handpicked for you.",
+      text: "Compare our favourite products in one place, then buy safely on Amazon at the latest price.",
+      button: "Browse products",
+      icon: "box"
+    },
+    {
+      eyebrow: "Tech & gadgets",
+      title: "Smarter tech for everyday life.",
+      text: "Audio, phones and accessories that are well reviewed and worth the money.",
+      button: "See tech picks",
+      icon: "electronics"
+    },
+    {
+      eyebrow: "Home & kitchen",
+      title: "Upgrade your home, the easy way.",
+      text: "Useful finds for your kitchen and living space, with Amazon's fast delivery.",
+      button: "Explore home picks",
+      icon: "home"
+    }
+  ],
 
   // Your Amazon Associates tracking ID (from affiliate-program.amazon.in). Usually ends in -21.
   amazonTag: "yourtag-21",
