@@ -41,7 +41,7 @@ window.PRODUCTS = [
     asin: "B08VWGK688",
     name: "Cosmic Byte CB-GK-18 Firefly Tenkeyless Mechanical Keyboard",
     category: "Computer Accessories",
-    description: "Compact tenkeyless mechanical keyboard with RGB lighting, a budget-friendly pick for gaming setups.",
+    description: "Compact tenkeyless mechanical keyboard that saves desk space, a budget-friendly pick for gaming setups.",
     icon: "keyboard",
     image: "",
     badge: ""
