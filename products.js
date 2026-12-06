@@ -110,6 +110,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    asin: "B0D6NBHSY7",
+    name: "Dr Trust Essential Body Composition Smart Weighing Scale",
+    category: "Health & Fitness",
+    description: "Digital weighing scale that tracks body composition along with weight, to help you monitor your health at home.",
+    icon: "fitness",
+    image: "",
+    badge: ""
+  },
+  {
     link: "https://link.amazon/B0hV2J8EK",
     name: "Product #1",          // TODO: type the product name
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
