@@ -101,6 +101,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    asin: "B0F3PQHWTZ",
+    name: "Sony WH-1000XM6 Wireless Noise Cancelling Headphones",
+    category: "Audio",
+    description: "Sony's flagship wireless headphones with noise cancelling and built-in microphones for clear calls.",
+    icon: "electronics",
+    image: "",
+    badge: ""
+  },
+  {
     link: "https://link.amazon/B0hV2J8EK",
     name: "Product #1",          // TODO: type the product name
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
