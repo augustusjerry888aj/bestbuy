@@ -92,6 +92,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    asin: "B0D8HY8CT8",
+    name: "Cosmic Byte Blitz Game Controller with Adjustable Vibration",
+    category: "Gaming",
+    description: "Gamepad with adjustable vibration for comfortable play on PC and other supported devices.",
+    icon: "gaming",
+    image: "",
+    badge: ""
+  },
+  {
     link: "https://link.amazon/B0hV2J8EK",
     name: "Product #1",          // TODO: type the product name
     category: "Products",            // TODO: e.g. Electronics, Kitchen, Home, Fitness
