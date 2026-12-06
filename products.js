@@ -11,7 +11,7 @@
 //         1) Upload a photo into the "images" folder on GitHub, then write "images/your-photo.jpg"
 //         2) Paste a picture web address, e.g. "https://.../photo.jpg"
 //         Leave it "" and a clean icon is shown (picked from the category).
-// icon  = OPTIONAL icon when there is no photo: box, mic, electronics, phone, laptop, kitchen,
+// icon  = OPTIONAL icon when there is no photo: box, mic, keyboard, electronics, phone, laptop, kitchen,
 //         home, fitness, fashion, beauty, watch
 //         Amazon rule: don't download Amazon's own product photos and re-upload them.
 //         Use your own photos, the maker's official photos, or image links Amazon gives you.
@@ -27,6 +27,15 @@ window.PRODUCTS = [
     image: "",
     icon: "mic",
     badge: "New"
+  },
+  {
+    asin: "B0F4K8KZS8",
+    name: "Kreo Mechanical Keyboard with Backlight & Detachable Cable",
+    category: "Computer Accessories",
+    description: "Anti-ghosting mechanical keyboard with backlighting and a detachable cable, for gaming and fast typing.",
+    image: "",
+    icon: "keyboard",
+    badge: ""
   },
   {
     link: "https://link.amazon/B0hV2J8EK",
