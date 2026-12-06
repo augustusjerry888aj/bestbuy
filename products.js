@@ -77,7 +77,7 @@ window.PRODUCTS = [
     asin: "B09XS7JWHH",
     name: "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
     category: "Audio",
-    description: "Premium wireless over-ear headphones with industry-leading noise cancelling for travel, work and music.",
+    description: "Premium wireless over-ear headphones with active noise cancelling for travel, work and music.",
     icon: "electronics",
     image: "",
     badge: ""
