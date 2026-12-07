@@ -155,15 +155,6 @@ window.PRODUCTS = [
     badge: ""
   },
   {
-    asin: "B0D6NBHSY7",
-    name: "Dr Trust Essential Body Composition Smart Weighing Scale",
-    category: "Home & Living",
-    description: "Digital weighing scale that tracks body composition along with weight, to help you monitor your health at home.",
-    icon: "fitness",
-    image: "images/dr-trust-scale.jpg",
-    badge: ""
-  },
-  {
     asin: "B0GQHMWKLY",
     name: "Amazon Basics Curvo Foldable 4-Step Ladder",
     category: "Home & Living",
@@ -206,6 +197,24 @@ window.PRODUCTS = [
     description: "Classic clear 750ml Bordeaux-style glass bottle with cork, for bottling home-made wine, juices or vinegar.",
     image: "images/bordeaux-750ml-bottle.jpg",
     icon: "kitchen",
+    badge: ""
+  },
+  {
+    asin: "B0D6NBHSY7",
+    name: "Dr Trust Essential Body Composition Smart Weighing Scale",
+    category: "Sports & Fitness",
+    description: "Digital weighing scale that tracks body composition along with weight, to help you monitor your health at home.",
+    icon: "fitness",
+    image: "images/dr-trust-scale.jpg",
+    badge: ""
+  },
+  {
+    link: "https://link.amazon/B03PKJcxa",
+    name: "Sports Headband for Men (Black)",
+    category: "Sports & Fitness",
+    description: "Stretchy sweat-wicking headband that keeps sweat and hair out of your face during gym, running and sports.",
+    image: "images/sports-headband-black.jpg",
+    icon: "fitness",
     badge: ""
   },
   {
