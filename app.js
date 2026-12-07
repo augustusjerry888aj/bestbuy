@@ -153,9 +153,18 @@
             '<div class="hero-actions"><a href="#products" class="btn btn-primary">' + esc(s.button || "Browse products") + ' <span class="arrow">&rarr;</span></a>' +
             '<a href="#why" class="btn btn-ghost">How it works</a></div>' +
           "</div>" +
-          '<div class="slide-art" aria-hidden="true">' +
+          '<div class="slide-art">' +
             '<div class="orb"></div>' +
-            '<div class="art-card main"><svg viewBox="0 0 24 24">' + ic + "</svg></div>" +
+            (function () {
+              // Slide shows a product photo (and links to it) when "product" (an asin) is set in config.js.
+              var prod = s.product ? products.filter(function (q) { return q.asin === s.product; })[0] : null;
+              var img = s.image || (prod && prod.image);
+              if (!img) return '<div class="art-card main"><svg viewBox="0 0 24 24">' + ic + "</svg></div>";
+              var inner = '<img src="' + esc(img) + '" alt="' + esc(prod ? prod.name : s.title) + '" />' + (prod ? '<span class="art-label">' + esc(prod.name) + ' <span class="arrow">&rarr;</span></span>' : "");
+              return prod
+                ? '<a class="art-card main photo btn-buy" href="' + esc(amazonUrl(prod)) + '" target="_blank" rel="sponsored nofollow noopener" data-i="' + products.indexOf(prod) + '" data-where="hero">' + inner + "</a>"
+                : '<div class="art-card main photo">' + inner + "</div>";
+            })() +
             '<div class="art-card chip1"><span class="dot"></span>Top rated</div>' +
             '<div class="art-card chip2"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Secure on Amazon</div>' +
           "</div>" +

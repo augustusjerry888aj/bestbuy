@@ -4,6 +4,7 @@ window.SITE_CONFIG = {
   siteName: "BuySure",
 
   // Sliding banner at the top of the home page. Add, remove or edit slides.
+  // Optional: product: "ASIN" shows that product's photo in the slide and links to it on Amazon.
   // icon can be: box, mic, electronics, phone, laptop, kitchen, home, fitness, fashion, beauty, watch
   heroSlides: [
     {
@@ -25,7 +26,9 @@ window.SITE_CONFIG = {
       title: "Upgrade your home, the easy way.",
       text: "Useful finds for your kitchen and living space, with Amazon's fast delivery.",
       button: "Explore home picks",
-      icon: "home"
+      icon: "home",
+      product: "B0G9V5F1RW",  // links to this product (Samsung WindFree AC)
+      image: "images/samsung-windfree-ac-wide.jpg"
     }
   ],
 
