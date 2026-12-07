@@ -49,9 +49,18 @@ window.PRODUCTS = [
   {
     link: "https://link.amazon/B00jaCFUM",
     name: "Apple iPad Air (Blue)",
-    category: "Tablets",
+    category: "Tablets & Accessories",
     description: "Thin and light iPad Air with a large Liquid Retina display, great for work, study, drawing and entertainment.",
     image: "images/apple-ipad-air-blue.jpg",
+    icon: "phone",
+    badge: ""
+  },
+  {
+    link: "https://link.amazon/B00v8pIRN",
+    name: "Tukzer Rechargeable Stylus Pen with Spare Tips",
+    category: "Tablets & Accessories",
+    description: "Fine-tip stylus pen for writing, drawing and note-taking on your tablet. USB-C rechargeable and comes with two spare tips.",
+    image: "images/tukzer-stylus-pen.jpg",
     icon: "phone",
     badge: ""
   },
