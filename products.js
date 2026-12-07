@@ -47,6 +47,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B02LO2tPh",
+    name: "Wireless Bluetooth Neckband Earphones",
+    category: "Headphones",
+    description: "Lightweight neckband earphones with in-line volume controls, made for workouts, commutes and all-day listening.",
+    image: "images/wireless-neckband-earphones.jpg",
+    icon: "electronics",
+    badge: ""
+  },
+  {
     link: "https://link.amazon/B00jaCFUM",
     name: "Apple iPad Air (Blue)",
     category: "Tablets & Accessories",
