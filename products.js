@@ -110,6 +110,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B00JCwHjY",
+    name: "One Gallon Glass Fermenting Jug with Airlock & Stopper",
+    category: "Home & Living",
+    description: "Clear one-gallon glass jug with a rubber stopper and airlock, for home brewing, kombucha, wine or fermenting at home.",
+    image: "images/glass-fermenting-jug.jpg",
+    icon: "kitchen",
+    badge: ""
+  },
+  {
     asin: "B0G43DF5QZ",
     name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
     category: "Music & Creators",
