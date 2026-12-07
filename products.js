@@ -137,6 +137,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://www.amazon.in/s?k=750ml+Glass+Bottle+With+Cork+W5+Bordeaux",   // TODO: replace with the product link
+    name: "750ml Glass Bottle with Cork (W5 Bordeaux)",
+    category: "Home & Living",
+    description: "Classic clear 750ml Bordeaux-style glass bottle with cork, for bottling home-made wine, juices or vinegar.",
+    image: "images/bordeaux-750ml-bottle.jpg",
+    icon: "kitchen",
+    badge: ""
+  },
+  {
     asin: "B0G43DF5QZ",
     name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
     category: "Music & Creators",
