@@ -41,6 +41,14 @@ window.SITE_CONFIG = {
   // Your Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX). Leave as is to turn tracking off.
   ga4Id: "G-XXXXXXXXXX",
 
+  // Live chat (free, from tawk.to). Paste the two IDs from your tawk.to embed link:
+  // https://embed.tawk.to/PROPERTY_ID/WIDGET_ID   Leave "" to hide the chat.
+  tawkPropertyId: "",
+  tawkWidgetId: "",
+
+  // Optional WhatsApp chat button, e.g. "919876543210" (country code + number, no + or spaces). Leave "" to hide.
+  whatsappNumber: "",
+
   // Which Amazon store your links go to.
   amazonDomain: "www.amazon.in"
 };
