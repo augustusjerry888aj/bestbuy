@@ -119,6 +119,24 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B0iSIxlKG",
+    name: "Philips Smart Wi-Fi LED Bulb (B22, Colour)",
+    category: "Home & Living",
+    description: "Colour-changing Wi-Fi smart bulb connected by WiZ. Control colours, brightness and schedules from your phone, no hub needed.",
+    image: "images/philips-smart-bulb.jpg",
+    icon: "home",
+    badge: ""
+  },
+  {
+    link: "https://link.amazon/B0bjD4rJw",
+    name: "Wipro Garnet Smart LED Bulb (B22, Colour)",
+    category: "Home & Living",
+    description: "Colour smart bulb with music sync. Works with the Wipro Next app, Amazon Alexa and Google Assistant.",
+    image: "images/wipro-garnet-smart-bulb.jpg",
+    icon: "home",
+    badge: ""
+  },
+  {
     asin: "B0G9V5F1RW",
     name: "Samsung WindFree 1.5 Ton 3 Star Inverter Split AC",
     category: "Home & Living",
