@@ -119,6 +119,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B041AcRGv",
+    name: "BREWBasket Amber Glass Fermenting Jug with Airlock, Stopper & Cap",
+    category: "Home & Living",
+    description: "Amber glass jug that shields contents from light, with an airlock, rubber stopper and screw cap for brewing and fermenting at home.",
+    image: "images/brewbasket-amber-jug.jpg",
+    icon: "kitchen",
+    badge: ""
+  },
+  {
     asin: "B0G43DF5QZ",
     name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
     category: "Music & Creators",
