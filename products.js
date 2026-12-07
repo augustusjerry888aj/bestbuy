@@ -146,6 +146,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B04ze66BD",
+    name: "Samsung 7 kg 5 Star Ecobubble Fully-Automatic Top Load Washing Machine",
+    category: "Home & Living",
+    description: "Top-load washer (WA70BG4441YYTL) with Ecobubble, Digital Inverter technology and a Quick Wash cycle, with controls on a rear panel.",
+    image: "images/samsung-ecobubble-washer.jpg",
+    icon: "home",
+    badge: ""
+  },
+  {
     asin: "B0D6NBHSY7",
     name: "Dr Trust Essential Body Composition Smart Weighing Scale",
     category: "Home & Living",
