@@ -189,5 +189,14 @@ window.PRODUCTS = [
     icon: "music",
     image: "images/kadence-music-stand.jpg",
     badge: ""
+  },
+  {
+    link: "https://link.amazon/B0gMCJSb3",
+    name: "Musedo MT-40W Metronome & Tuner",
+    category: "Music & Creators",
+    description: "2-in-1 digital metronome and tuner with a clear backlit display and built-in mic, for practice on almost any instrument.",
+    image: "images/musedo-mt40w-tuner.jpg",
+    icon: "music",
+    badge: ""
   }
 ];
