@@ -25,7 +25,7 @@ window.PRODUCTS = [
     category: "Headphones",
     description: "Sony's flagship wireless headphones with noise cancelling and built-in microphones for clear calls.",
     icon: "electronics",
-    image: "",
+    image: "images/sony-wh-1000xm6.jpg",
     badge: ""
   },
   {
@@ -34,7 +34,7 @@ window.PRODUCTS = [
     category: "Headphones",
     description: "Premium wireless over-ear headphones with active noise cancelling for travel, work and music.",
     icon: "electronics",
-    image: "",
+    image: "images/sony-wh-1000xm5.jpg",
     badge: ""
   },
   {
@@ -43,7 +43,7 @@ window.PRODUCTS = [
     category: "Headphones",
     description: "Sony wireless headphones with noise cancelling and multi-point pairing, so you can switch between phone and laptop easily.",
     icon: "electronics",
-    image: "",
+    image: "images/sony-multipoint.jpg",
     badge: ""
   },
   {
@@ -52,7 +52,7 @@ window.PRODUCTS = [
     category: "Gaming & PC",
     description: "Force-feedback racing wheel with pedals for a realistic driving feel in racing games.",
     icon: "gaming",
-    image: "",
+    image: "images/logitech-g29.jpg",
     badge: ""
   },
   {
@@ -70,7 +70,7 @@ window.PRODUCTS = [
     category: "Gaming & PC",
     description: "Compact tenkeyless mechanical keyboard that saves desk space, a budget-friendly pick for gaming setups.",
     icon: "keyboard",
-    image: "",
+    image: "images/cosmic-byte-firefly.jpg",
     badge: ""
   },
   {
@@ -79,7 +79,7 @@ window.PRODUCTS = [
     category: "Gaming & PC",
     description: "Gamepad with adjustable vibration for comfortable play on PC and other supported devices.",
     icon: "gaming",
-    image: "",
+    image: "images/cosmic-byte-blitz.jpg",
     badge: ""
   },
   {
@@ -88,7 +88,7 @@ window.PRODUCTS = [
     category: "Home & Living",
     description: "Samsung WindFree inverter split AC (model AR60H18D1LWNNA), designed to cool without harsh direct drafts.",
     icon: "ac",
-    image: "",
+    image: "images/samsung-windfree-ac.jpg",
     badge: ""
   },
   {
@@ -97,7 +97,7 @@ window.PRODUCTS = [
     category: "Home & Living",
     description: "Digital weighing scale that tracks body composition along with weight, to help you monitor your health at home.",
     icon: "fitness",
-    image: "",
+    image: "images/dr-trust-scale.jpg",
     badge: ""
   },
   {
@@ -106,7 +106,7 @@ window.PRODUCTS = [
     category: "Home & Living",
     description: "Foldable 4-step ladder with non-marring feet that protect your floors. Folds flat for easy storage.",
     icon: "home",
-    image: "",
+    image: "images/amazon-basics-ladder.jpg",
     badge: ""
   },
   {
@@ -124,7 +124,7 @@ window.PRODUCTS = [
     category: "Music & Creators",
     description: "Height-adjustable sheet music stand (K-NSTD-NK09F) for practice, lessons and live performance.",
     icon: "music",
-    image: "",
+    image: "images/kadence-music-stand.jpg",
     badge: ""
   }
 ];
