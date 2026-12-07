@@ -128,6 +128,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B08G0q15R",
+    name: "GUTBasket Home Wine Making Kit",
+    category: "Home & Living",
+    description: "Starter kit with a glass fermenting jar, airlock lid, brewer's yeast, no-rinse sanitiser and a step-by-step guide.",
+    image: "images/gutbasket-wine-kit.jpg",
+    icon: "kitchen",
+    badge: ""
+  },
+  {
     asin: "B0G43DF5QZ",
     name: "MAONO A04 Gen2 XLR Condenser Podcast Microphone",
     category: "Music & Creators",
