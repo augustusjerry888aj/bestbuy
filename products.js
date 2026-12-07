@@ -139,7 +139,7 @@ window.PRODUCTS = [
   {
     link: "https://link.amazon/B00JCwHjY",
     name: "One Gallon Glass Fermenting Jug with Airlock & Stopper",
-    category: "Home & Living",
+    category: "Winemaking Kit",
     description: "Clear one-gallon glass jug with a rubber stopper and airlock, for home brewing, kombucha, wine or fermenting at home.",
     image: "images/glass-fermenting-jug.jpg",
     icon: "kitchen",
@@ -148,7 +148,7 @@ window.PRODUCTS = [
   {
     link: "https://link.amazon/B041AcRGv",
     name: "BREWBasket Amber Glass Fermenting Jug with Airlock, Stopper & Cap",
-    category: "Home & Living",
+    category: "Winemaking Kit",
     description: "Amber glass jug that shields contents from light, with an airlock, rubber stopper and screw cap for brewing and fermenting at home.",
     image: "images/brewbasket-amber-jug.jpg",
     icon: "kitchen",
@@ -157,7 +157,7 @@ window.PRODUCTS = [
   {
     link: "https://link.amazon/B08G0q15R",
     name: "GUTBasket Home Wine Making Kit",
-    category: "Home & Living",
+    category: "Winemaking Kit",
     description: "Starter kit with a glass fermenting jar, airlock lid, brewer's yeast, no-rinse sanitiser and a step-by-step guide.",
     image: "images/gutbasket-wine-kit.jpg",
     icon: "kitchen",
@@ -166,7 +166,7 @@ window.PRODUCTS = [
   {
     link: "https://www.amazon.in/s?k=750ml+Glass+Bottle+With+Cork+W5+Bordeaux",   // TODO: replace with the product link
     name: "750ml Glass Bottle with Cork (W5 Bordeaux)",
-    category: "Home & Living",
+    category: "Winemaking Kit",
     description: "Classic clear 750ml Bordeaux-style glass bottle with cork, for bottling home-made wine, juices or vinegar.",
     image: "images/bordeaux-750ml-bottle.jpg",
     icon: "kitchen",
