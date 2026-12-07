@@ -80,29 +80,72 @@
       "</div></article>";
   }
 
+  var cats = [];
+  products.forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
+  function slug(c) { return "cat-" + c.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
+
+  // Products are shown grouped under a heading for each category.
   function render() {
     var q = search.value.trim().toLowerCase();
     var html = "", n = 0;
-    products.forEach(function (p, i) {
-      if (activeCat !== "All" && p.category !== activeCat) return;
-      if (q && (p.name + " " + p.description + " " + p.category).toLowerCase().indexOf(q) === -1) return;
-      html += card(p, i); n++;
+    cats.forEach(function (c) {
+      if (activeCat !== "All" && c !== activeCat) return;
+      var cards = "";
+      products.forEach(function (p, i) {
+        if (p.category !== c) return;
+        if (q && (p.name + " " + p.description + " " + p.category).toLowerCase().indexOf(q) === -1) return;
+        cards += card(p, i); n++;
+      });
+      if (cards) html += '<section class="cat-section" id="' + slug(c) + '"><h3 class="cat-heading">' + esc(c) + "</h3>" + '<div class="grid">' + cards + "</div></section>";
     });
     grid.innerHTML = html;
     empty.hidden = n > 0;
   }
 
-  var cats = ["All"];
-  products.forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
-  filters.innerHTML = cats.map(function (c) {
+  function setCat(c) {
+    activeCat = c;
+    filters.querySelectorAll(".chip").forEach(function (x) {
+      var on = x.getAttribute("data-cat") === c; x.classList.toggle("active", on);
+      if (on) filters.scrollTo({ left: x.offsetLeft - 24, behavior: "smooth" });
+    });
+    render();
+  }
+  filters.innerHTML = ["All"].concat(cats).map(function (c) {
     return '<button class="chip' + (c === "All" ? " active" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
   }).join("");
   filters.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-cat]"); if (!b) return;
-    activeCat = b.getAttribute("data-cat");
-    filters.querySelectorAll(".chip").forEach(function (x) { x.classList.toggle("active", x === b); });
-    render();
+    var b = e.target.closest("[data-cat]"); if (b) setCat(b.getAttribute("data-cat"));
   });
+
+  // "Shop by category" tiles at the top of the page.
+  var tiles = document.getElementById("cat-tiles");
+  tiles.innerHTML = cats.map(function (c) {
+    var items = products.filter(function (p) { return p.category === c; });
+    var withPic = items.filter(function (p) { return p.image; })[0];
+    var pic = withPic ? '<img src="' + esc(withPic.image) + '" alt="" loading="lazy" />' : '<svg viewBox="0 0 24 24">' + iconFor(items[0]) + "</svg>";
+    return '<button class="cat-tile" data-tile="' + esc(c) + '"><span class="cat-pic">' + pic + '</span><span class="cat-name">' + esc(c) +
+      '</span><span class="cat-count">' + items.length + (items.length === 1 ? " product" : " products") + "</span></button>";
+  }).join("");
+  tiles.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-tile]"); if (!t) return;
+    search.value = ""; setCat(t.getAttribute("data-tile"));
+    document.getElementById("products").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Tile / list view switch (mainly for phones). Remembers the choice.
+  var main = document.getElementById("products");
+  function setView(v) {
+    main.classList.toggle("view-list", v === "list");
+    main.classList.toggle("view-grid", v !== "list");
+    document.getElementById("view-grid").classList.toggle("on", v !== "list");
+    document.getElementById("view-list").classList.toggle("on", v === "list");
+    try { localStorage.setItem("productView", v); } catch (e) {}
+  }
+  var savedView = null; try { savedView = localStorage.getItem("productView"); } catch (e) {}
+  setView(savedView || "grid");
+  document.getElementById("view-grid").onclick = function () { setView("grid"); };
+  document.getElementById("view-list").onclick = function () { setView("list"); };
+
   search.addEventListener("input", render);
 
   function itemFor(p) {
