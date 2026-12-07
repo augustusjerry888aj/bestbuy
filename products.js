@@ -102,9 +102,9 @@ window.PRODUCTS = [
   },
   {
     link: "https://link.amazon/B0iIot0DV",
-    name: "WZATCO Full HD Smart Projector with Auto Focus",
+    name: "WZATCO Full HD Projector with Auto Focus",
     category: "Home & Living",
-    description: "Compact 1080p projector with auto focus and a rotating stand, for a big-screen movie night at home.",
+    description: "Compact 1080p projector with auto focus and an adjustable stand, for a big-screen movie night at home.",
     image: "images/wzatco-projector.jpg",
     icon: "laptop",
     badge: ""
