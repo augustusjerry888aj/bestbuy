@@ -47,6 +47,15 @@ window.PRODUCTS = [
     badge: ""
   },
   {
+    link: "https://link.amazon/B00jaCFUM",
+    name: "Apple iPad Air (Blue)",
+    category: "Tablets",
+    description: "Thin and light iPad Air with a large Liquid Retina display, great for work, study, drawing and entertainment.",
+    image: "images/apple-ipad-air-blue.jpg",
+    icon: "phone",
+    badge: ""
+  },
+  {
     asin: "B013DYX7BS",
     name: "Logitech G29 Driving Force Racing Wheel",
     category: "Gaming & PC",
