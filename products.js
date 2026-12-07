@@ -57,9 +57,9 @@ window.PRODUCTS = [
   },
   {
     link: "https://link.amazon/B00jaCFUM",
-    name: "Apple iPad Air (Blue)",
+    name: "Apple iPad Air M3 (Blue)",
     category: "Tablets & Accessories",
-    description: "Thin and light iPad Air with a large Liquid Retina display, great for work, study, drawing and entertainment.",
+    description: "Thin and light iPad Air powered by the Apple M3 chip, with a Liquid Retina display, great for work, study, drawing and entertainment.",
     image: "images/apple-ipad-air-blue.jpg",
     icon: "phone",
     badge: ""

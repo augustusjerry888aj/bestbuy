@@ -4,7 +4,7 @@ window.SITE_CONFIG = {
   siteName: "BuySure",
 
   // Sliding banner at the top of the home page. Add, remove or edit slides.
-  // Optional: product: "ASIN" shows that product's photo in the slide and links to it on Amazon.
+  // Optional: product: "ASIN" (or the product's link) shows that product's photo in the slide and links to it on Amazon.
   // icon can be: box, mic, electronics, phone, laptop, kitchen, home, fitness, fashion, beauty, watch
   heroSlides: [
     {
@@ -12,14 +12,17 @@ window.SITE_CONFIG = {
       title: "Top products, handpicked for you.",
       text: "Compare our favourite products in one place, then buy safely on Amazon at the latest price.",
       button: "Browse products",
-      icon: "box"
+      icon: "box",
+      product: "B09XS7JWHH",  // Sony WH-1000XM5
+      image: "images/sony-wh-1000xm5-hero.jpg"
     },
     {
       eyebrow: "Tech & gadgets",
       title: "Smarter tech for everyday life.",
-      text: "Audio, phones and accessories that are well reviewed and worth the money.",
+      text: "Tablets, audio and accessories that are well reviewed and worth the money.",
       button: "See tech picks",
-      icon: "electronics"
+      icon: "electronics",
+      product: "https://link.amazon/B00jaCFUM"  // Apple iPad Air M3 (products without an ASIN use their link)
     },
     {
       eyebrow: "Home & kitchen",

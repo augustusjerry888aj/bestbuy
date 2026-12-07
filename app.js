@@ -157,7 +157,7 @@
             '<div class="orb"></div>' +
             (function () {
               // Slide shows a product photo (and links to it) when "product" (an asin) is set in config.js.
-              var prod = s.product ? products.filter(function (q) { return q.asin === s.product; })[0] : null;
+              var prod = s.product ? products.filter(function (q) { return q.asin === s.product || q.link === s.product; })[0] : null;
               var img = s.image || (prod && prod.image);
               if (!img) return '<div class="art-card main"><svg viewBox="0 0 24 24">' + ic + "</svg></div>";
               var inner = '<img src="' + esc(img) + '" alt="' + esc(prod ? prod.name : s.title) + '" />' + (prod ? '<span class="art-label">' + esc(prod.name) + ' <span class="arrow">&rarr;</span></span>' : "");
